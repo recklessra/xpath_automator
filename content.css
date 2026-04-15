@@ -1,0 +1,43 @@
+/* Unique class to avoid conflict */
+.cs-pro-hovered {
+  outline: 2px solid #007AFF !important;
+  background-color: rgba(0, 122, 255, 0.2) !important;
+  cursor: crosshair !important;
+  transition: all 0.1s ease !important;
+}
+
+#cs-pro-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  color: #1D1D1F;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid rgba(0,0,0,0.05);
+  animation: cs-slide-up 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cs-pro-toast-title {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0;
+}
+
+.cs-pro-toast-subtitle {
+  font-size: 12px;
+  color: #86868B;
+  margin: 0;
+}
+
+@keyframes cs-slide-up {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

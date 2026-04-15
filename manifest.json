@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "CodeSelector Pro",
+  "version": "1.0.0",
+  "description": "ワンクリックで最適化されたXPath、CSSセレクタ、Playwright/Puppeteerコードを要素から自動生成します。",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon_16.png",
+      "48": "icon_48.png",
+      "128": "icon_128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon_16.png",
+    "48": "icon_48.png",
+    "128": "icon_128.png"
+  }
+}
